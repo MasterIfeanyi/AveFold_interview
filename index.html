@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090c18">
+<title>Your Hero Profile</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="stars" aria-hidden="true"></div>
+<main class="wrap">
+  <header class="topbar"><span class="brand">✦ Ifeanyi</span><button class="theme" id="themeToggle" type="button" aria-pressed="false">☀️ Light mode</button></header>
+  <article class="card" aria-label="Personal profile card">
+    <section class="art" aria-label="Interactive profile emblem">
+      <div class="orbit" aria-hidden="true"></div>
+      <button class="avatar-button" id="avatar" type="button" aria-label="Profile emblem. Double-click to reveal a surprise.">
+        <span class="avatar-art front" aria-hidden="true">🦸</span><span class="avatar-art doom" aria-hidden="true"></span><span class="sr-only" id="revealStatus" aria-live="polite">Hero emblem</span>
+      </button>
+      <div class="hint">DOUBLE-CLICK YOUR EMBLEM FOR A SECRET</div>
+    </section>
+    <section class="content">
+      <span class="eyebrow">Your origin story starts here</span>
+      <h1 class="name">Ifeanyi Chima</h1>
+      <p class="role">Web Developer</p>
+      <div class="rule"></div>
+      <div class="label">Your power set</div>
+      <div class="skills"><span class="skill">Web Development</span><span class="skill">UI/UX Design</span><span class="skill">AI Engineering</span></div>
+      <p class="bio">Building bold ideas, solving tough missions, and making the next chapter count. Replace this line with a short introduction that sounds like you.</p>
+      <div class="badge"><span class="pulse"></span> Ready for the next mission</div>
+    </section>
+  </article>
+  <div class="footer">A little hero energy for your corner of the multiverse.</div>
+</main>
+<script type="module" src="script.js"></script>
+</body>
+</html>
+
+
